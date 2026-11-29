@@ -79,7 +79,7 @@ Remember, you don't have much time. Tell us something interesting, do not try to
 
 ## Final presentation (25 pts)
 
-(~15-20 minutes) You will be presenting your completed project. Try to tell a story, give the most interesting aspects, don't try to include every single thing.  See the <a href = "https://ds190-capstone.netlify.app/slides/2025-09-02-writing" target = "_blank">presentation notes</a> for more suggestions.
+(~15 minutes) You will be presenting your completed project. Try to tell a story, give the most interesting aspects, don't try to include every single thing.  See the <a href = "https://ds190-capstone.netlify.app/slides/2025-09-02-writing" target = "_blank">presentation notes</a> for more suggestions.
 
 
 # Engagement
