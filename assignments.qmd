@@ -53,11 +53,11 @@ A description of ethical challenges and how you've addressed them in your capsto
 
 ## project draft (10 pts)
 
-Using literate programming, your draft write-up should include an introduction, contextualization (e.g., literature review, background of problem, etc.), description of the data, ethical challenges and how you've addressed them, well-described analysis, conclusion, and references.
+Using literate programming, your draft write-up should include an introduction, contextualization (e.g., literature review, background of problem, etc.), description of the data, ethical challenges and how you've addressed them, well-described analysis, conclusion, and references. It should be clear what *you* did to go "beyond" for the data science capstone.
 
 ## final write-up (25 pts)
 
-Using literate programming, your final write-up should include an introduction, contextualization (e.g., literature review, background of problem, etc.), description of the data, ethical challenges and how you've addressed them, well-described analysis, conclusion, and references.
+Using literate programming, your final write-up should include an introduction, contextualization (e.g., literature review, background of problem, etc.), description of the data, ethical challenges and how you've addressed them, well-described analysis, conclusion, and references. It should be clear what *you* did to go "beyond" for the data science capstone.
  
 # Presentations
 
