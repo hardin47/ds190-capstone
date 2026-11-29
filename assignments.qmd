@@ -53,11 +53,11 @@ A description of ethical challenges and how you've addressed them in your capsto
 
 ## project draft (10 pts)
 
-Using literate programming, your draft write-up should include an introduction, contextualization (e.g., literature review, background of problem, etc.), description of the data, ethical challenges and how you've addressed them, well-described analysis, and conclusion.
+Using literate programming, your draft write-up should include an introduction, contextualization (e.g., literature review, background of problem, etc.), description of the data, ethical challenges and how you've addressed them, well-described analysis, conclusion, and references.
 
 ## final write-up (25 pts)
 
-Using literate programming, your final write-up should include an introduction, contextualization (e.g., literature review, background of problem, etc.), description of the data, ethical challenges and how you've addressed them, well-described analysis, and conclusion.
+Using literate programming, your final write-up should include an introduction, contextualization (e.g., literature review, background of problem, etc.), description of the data, ethical challenges and how you've addressed them, well-described analysis, conclusion, and references.
  
 # Presentations
 
@@ -79,7 +79,7 @@ Remember, you don't have much time. Tell us something interesting, do not try to
 
 ## Final presentation (25 pts)
 
-(~20 minutes) You will be presenting your completed project. Try to tell a story, give the most interesting aspects, don't try to include every single thing.  See the <a href = "https://ds190-capstone.netlify.app/slides/2025-09-02-writing" target = "_blank">presentation notes</a> for more suggestions.
+(~15-20 minutes) You will be presenting your completed project. Try to tell a story, give the most interesting aspects, don't try to include every single thing.  See the <a href = "https://ds190-capstone.netlify.app/slides/2025-09-02-writing" target = "_blank">presentation notes</a> for more suggestions.
 
 
 # Engagement
